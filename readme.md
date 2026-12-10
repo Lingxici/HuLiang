@@ -81,7 +81,7 @@ python main.py
 ---
 
 ## 📅 定时任务
-默认：**每天 北京时间 02:17** 执行
+默认：**每天 北京时间 10:17** 执行
 修改定时：编辑 `.github/workflows/auto.yml`
 ```yaml
 on:

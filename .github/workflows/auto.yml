@@ -2,7 +2,7 @@ name: 虎牙虎粮自动发放
 
 on:
   schedule:
-    - cron: '17 2 * * *'   # UTC 02:17 = 北京时间 10:17
+    - cron: '17 17 * * *'   # UTC 17:17 = 北京时间 01:17
   workflow_dispatch:
     inputs:
       rooms:

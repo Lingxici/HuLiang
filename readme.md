@@ -86,7 +86,7 @@ python main.py
 ```yaml
 on:
   schedule:
-    - cron: '17 2 * * *'   # UTC 02:17 = 北京时间 10:17
+    - cron: '17 17 * * *'   # UTC 17:17 = 北京时间 01:17
 ```
 
 ---
